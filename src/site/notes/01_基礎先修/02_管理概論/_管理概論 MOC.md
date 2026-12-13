@@ -124,4 +124,4 @@ flowchart TD
 - **管理職能**：[[control-7_控制職能]] · [[bounded-rationality_有限理性]] · [[strategic-planning_策略規劃]] · [[strategic-management_策略管理]]
 - **組織與變革**：[[organizational-structure_組織結構]] · [[change-management_變革管理]] · [[organizational-behavior_組織行為]]
 - **領導與激勵**：[[two-factor-theory_雙因素理論]] · [[transformational-leadership_轉換型領導]] · [[servant-leadership_僕人式領導]]
-- **策略工具箱**：[[Porter's Five Forces Analysis_波特五力分析]] · [[SWOT分析]] · [[BCG矩陣]] · [[balanced-scorecard-bsc_平衡計分卡|平衡計分卡]]
+- **策略工具箱**：[[Porter's Five Forces Analysis_波特五力分析]] · [[SWOT分析]] · [[BCG_Matrix_波士頓矩陣與動態現金流]] · [[balanced-scorecard-bsc_平衡計分卡|平衡計分卡]]

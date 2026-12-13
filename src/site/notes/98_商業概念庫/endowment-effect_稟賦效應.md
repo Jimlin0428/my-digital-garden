@@ -74,7 +74,7 @@ flowchart TD
 ```
 
 ### 2.1 損失厭惡：稟賦效應的核心數學引擎
-- **理論映射**：稟賦效應是 **[[prospect-theory_展望理論\|展望理論（Prospect Theory）]]** 中「損失厭惡（Loss Aversion）」在所有權領域的直接展現。
+- **理論映射**：稟賦效應是 **[[98_商業概念庫/Prospect_Theory_Executive_Risk_展望理論與高管風險決策\|展望理論（Prospect Theory）]]** 中「損失厭惡（Loss Aversion）」在所有權領域的直接展現。
 - **參考點位移（Shift of Reference Point）**：
   一旦物品進入個人的物理或心理空間，大腦的參考點立刻更新為「**我已擁有該物品**」。
   - **賣方心理**：賣掉物品被解讀為**損失（Loss）**，大腦承受斜率陡峭的痛苦感受；
@@ -206,7 +206,7 @@ flowchart LR
 
 ### 6.2 商業概念庫相關卡片
 - [[loss-aversion_損失厭惡\|loss-aversion_損失厭惡]]（稟賦效應的核心心理學發動機）
-- [[prospect-theory_展望理論\|prospect-theory_展望理論]]（S 型價值函數之數學理論母體）
+- [[98_商業概念庫/Prospect_Theory_Executive_Risk_展望理論與高管風險決策\|prospect-theory_展望理論]]（S 型價值函數之數學理論母體）
 - [[98_商業概念庫/framing-effect_框架效應\|framing-effect_框架效應]]（透過「擁有權框架」操控決策者的心理參考點）
 - [[mental-accounting_心智帳戶\|mental-accounting_心智帳戶]]（不同心智帳戶對資產價值的非理性分類與評估）
 - [[98_商業概念庫/vpc-value-price-cost_價值價格成本分析\|vpc-value-price-cost_價值價格成本分析]]（心理所有權如何放大顧客感知價值 $V$，拉大 $V - P$ 剩餘）

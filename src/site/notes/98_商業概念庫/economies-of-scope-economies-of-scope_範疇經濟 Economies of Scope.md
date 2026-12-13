@@ -128,5 +128,5 @@ flowchart LR
 - [[98_商業概念庫/economies-of-scale_規模經濟\|economies-of-scale_規模經濟]] ｜ [[98_商業概念庫/Economies_of_Scale_Scope_Experience_規模範疇與經驗曲線\|規模範疇與經驗曲線]]（成本降低三大鐵律對照）
 - [[98_商業概念庫/platform-envelopment_平台包夾\|platform-envelopment_平台包夾]]（科技巨頭運用需求面範疇經濟與同捆策略跨界吞併對手的進攻武器）
 - [[98_商業概念庫/BCG_Matrix_波士頓矩陣與動態現金流\|BCG 矩陣]] ｜ [[98_商業概念庫/SOTP_零件加總估值法 Sum of the Parts\|SOTP 零件加總估值法]]（檢驗多角化綜效 vs. 多角化折價的財務評價工具）
-- [[tce-transaction-cost-economics_交易成本理論\|TCE 交易成本理論]]（為何共享資源必須在企業內部整合而非透過外部授權交易）
+- [[98_商業概念庫/TCE_Transaction_Cost_Economics_交易成本理論\|TCE 交易成本理論]]（為何共享資源必須在企業內部整合而非透過外部授權交易）
 - [[98_商業概念庫/category-killer_品類殺手 Category Killer\|品類殺手]] ｜ [[98_商業概念庫/vpc-value-price-cost_價值價格成本分析\|VPC 價值價格成本分析]]

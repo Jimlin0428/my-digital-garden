@@ -389,4 +389,4 @@ flowchart TD
   - [[product-differentiation_產品差異化]] ｜ [[barriers-to-entry_進入障礙]] ｜ [[switching-costs_轉換成本]]
   - [[economies-of-scale_規模經濟]] ｜ [[return-on-invested-capital_資本投入報酬率]] ｜ [[total-asset-turnover-ratio_總資產週轉率]]
   - [[cash-switching-cycle_現金轉換週期]] ｜ [[dupont-analysis_杜邦分析法]] ｜ [[strategy-coopetition_競合戰略 Coopetition]]
-  - [[value-net_價值網]] ｜ [[BCG矩陣]] ｜ [[SWOT分析]] ｜ [[nine-box-matrix_九宮格法]] ｜ [[vpc-value-price-cost_價值價格成本分析|VPC 價值價格成本分析]]
+  - [[value-net_價值網]] ｜ [[BCG_Matrix_波士頓矩陣與動態現金流]] ｜ [[SWOT分析]] ｜ [[nine-box-matrix_九宮格法]] ｜ [[vpc-value-price-cost_價值價格成本分析|VPC 價值價格成本分析]]

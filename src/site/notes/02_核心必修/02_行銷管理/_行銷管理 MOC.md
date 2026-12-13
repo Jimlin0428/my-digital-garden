@@ -86,7 +86,7 @@ flowchart TD
 
 ---
 
-## 💎 推薦關聯之 [[98_商業概念庫]] 原子卡片
+## 💎 推薦關聯之 [[home#💡 98_商業概念庫 (Commercial Concept Library)|98_商業概念庫]] 原子卡片
 
 - **行銷與顧客**：[[market-segmentation_市場區隔]] · [[positioning-strategy_定位策略|市場定位]] · [[customer-value_顧客讓渡價值]] · [[marketing-4p-mix_行銷4P]]
 - **品牌權益**：[[brand-equity_品牌權益]] · [[brand-4_品牌形象|品牌形象]] · [[brand-10_品牌延伸|品牌延伸]] · [[product-2_產品線延伸]]

@@ -237,4 +237,4 @@ flowchart TD
 - [[98_商業概念庫/vpc-value-price-cost_價值價格成本分析\|vpc-value-price-cost_價值價格成本分析]]（衡量效率前緣突破幅度的量化公式）
 - [[98_商業概念庫/value-curve_價值曲線\|value-curve_價值曲線]]（藍海策略 ERRC 四步動作重塑價值成本前緣）
 - [[98_商業概念庫/dfm-design-for-manufacturability_可製造性設計\|dfm-design-for-manufacturability_可製造性設計]]（在研發源頭消除浪費、將企業推向生產力前緣的工程利器）
-- [[tce-transaction-cost-economics_交易成本理論\|tce-transaction-cost-economics_交易成本理論]]（透過自製與外購邊界優化，壓低總成本以逼近效率前緣）
+- [[98_商業概念庫/TCE_Transaction_Cost_Economics_交易成本理論\|tce-transaction-cost-economics_交易成本理論]]（透過自製與外購邊界優化，壓低總成本以逼近效率前緣）

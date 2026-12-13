@@ -93,7 +93,7 @@ quadrantChart
 
 ---
 
-## 🔗 推薦關聯之 [[98_商業概念庫\|98_商業概念庫]] 原子卡片
+## 🔗 推薦關聯之 [[home#💡 98_商業概念庫 (Commercial Concept Library)\|98_商業概念庫]] 原子卡片
 - [[98_商業概念庫/corporate-3_合資企業\|corporate-3_合資企業]]
 - [[98_商業概念庫/strategy-alliance_策略聯盟\|strategy-alliance_策略聯盟]]
 - [[98_商業概念庫/TCE_Transaction_Cost_Economics_交易成本理論\|TCE_Transaction_Cost_Economics_交易成本理論]]

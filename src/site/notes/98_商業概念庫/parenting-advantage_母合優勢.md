@@ -129,5 +129,5 @@ flowchart TD
 - [[98_商業概念庫/economies-of-scope-economies-of-scope_範疇經濟 Economies of Scope\|範疇經濟 (Economies of Scope)]]（母公司「連結影響」所創造的跨事業部共享資源綜效，以及過度多角化的折價陷阱）
 - [[98_商業概念庫/BCG_Matrix_波士頓矩陣與動態現金流\|BCG 矩陣]] ｜ [[98_商業概念庫/GE_McKinsey_Matrix_通用奇異矩陣\|GE 麥肯錫九宮格]]（傳統投資組合分析工具，與阿什里奇母合矩陣互為補充）
 - [[98_商業概念庫/SOTP_零件加總估值法 Sum of the Parts\|SOTP 零件加總估值法]]（從資本市場角度量化集團是否存在「母合溢價」還是「多角化折價」）
-- [[tce-transaction-cost-economics_交易成本理論\|TCE 交易成本理論]]（從內部管理官僚成本 vs. 市場交易成本界定集團併購邊界）
+- [[98_商業概念庫/TCE_Transaction_Cost_Economics_交易成本理論\|TCE 交易成本理論]]（從內部管理官僚成本 vs. 市場交易成本界定集團併購邊界）
 - [[98_商業概念庫/endowment-effect_稟賦效應\|稟賦效應]]（解釋為何許多集團總部明知某事業已落入異類領域卻遲遲不願剝離的心理障礙）

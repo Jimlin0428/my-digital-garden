@@ -17,7 +17,7 @@
 ### 1.1 學術奠基
 - **提出學者**：行為經濟學先驅、諾貝爾經濟學獎得主 **阿莫斯·特沃斯基（Amos Tversky）** 與 **丹尼爾·康納曼（Daniel Kahneman）**。
 - **奠基著作**：1981 年發表於頂級期刊《Science》的劃時代論文 **《The Framing of Decisions and the Psychology of Choice》（決策的框架與選擇心理學）**。
-- **底層支柱**：框架效應直接植根於兩位學者於 1979 年創立的 **[[prospect-theory_展望理論\|展望理論（Prospect Theory）]]**，證實人類在面對「潛在獲益」時偏好確定性（風險趨避），而在面對「潛在損失」時偏好賭一把（風險尋求）。
+- **底層支柱**：框架效應直接植根於兩位學者於 1979 年創立的 **[[98_商業概念庫/Prospect_Theory_Executive_Risk_展望理論與高管風險決策\|展望理論（Prospect Theory）]]**，證實人類在面對「潛在獲益」時偏好確定性（風險趨避），而在面對「潛在損失」時偏好賭一把（風險尋求）。
 
 ---
 
@@ -227,7 +227,7 @@ sequenceDiagram
 - [[04_主題選修/12_產業分析與投資策略/02_模組筆記/Module_1_總論與架構/M1-6_產業分析模式與九大分析工具矩陣\|M1-6 產業分析模式與九大分析工具矩陣]]：高階策略團隊在產業轉折點判讀時，需防範因管理層內部框架僵化導致的戰略短視。
 
 ### 6.2 商業概念庫相關卡片
-- [[prospect-theory_展望理論\|prospect-theory_展望理論]]（框架效應的數學與理論母體）
+- [[98_商業概念庫/Prospect_Theory_Executive_Risk_展望理論與高管風險決策\|prospect-theory_展望理論]]（框架效應的數學與理論母體）
 - [[loss-aversion_損失厭惡\|loss-aversion_損失厭惡]]（框架效應產生強大非對稱影響力的底層發動機）
 - [[98_商業概念庫/anchoring-effect_錨定效應\|anchoring-effect_錨定效應]]（數值維度的框架鎖定機制）
 - [[mental-accounting_心智帳戶\|mental-accounting_心智帳戶]]（金錢在不同心理框架下的非理性分流）
