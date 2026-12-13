@@ -52,9 +52,10 @@ flowchart TD
  end
 
  subgraph M4["模組四：公司策略與全球布局 (Corporate & Global Strategy)"]
- S4_1["Session 4-1 / Chapter 9<br><b>多角化策略：多角化策略與事業布局</b><br>相關/非相關多角化 · BCG矩陣 · GE九宮格 · M&A 與綜效"]
+ S4_1["Session 4-1 / Chapter 9<br><b>多角化策略：多角化策略與事業布局</b><br>Scale vs Scope · Pure-Play 估值 · 母合優勢 · BCG 外部驗證"]
  S4_2["Session 4-2 / Chapter 10<br><b>全球化策略：全球化策略與市場進入模式</b><br>CAGE 距離 · 國際化四型態 · 進入模式光譜 · Dunning OLI"]
- S4_1 --> S4_2
+ S4_3["Session 4 Case<br><b>X-Tech 中國進入個案：合資 vs. 獨資</b><br>雙重不確定性 · 夥伴篩選三層漏斗 · CEO 代理問題"]
+ S4_1 --> S4_2 --> S4_3
  end
 
  subgraph M5["模組五：公司成長與變革轉型 (Growth & Transformation)"]
@@ -138,6 +139,19 @@ flowchart TD
 
 ---
 
+### 🔹 模組四：公司策略與全球布局 (Corporate & Global Strategy)
+- **[[02_核心必修/04_策略管理/02_模組筆記/Module_4_公司策略與全球布局/M4-1_多角化策略與事業布局\|M4-1 多角化策略與事業布局 (Ch09 / Session 4-1)]]** 🟢
+  - 擴張雙軸：Scale Out（左腦效率）vs. Scope Out（右腦創意）；富士軟片（Astalift 護膚/醫療影像）vs. 柯達、LG 獨立化妝品品牌隔離、Bain 1998 利潤池分析。
+  - 多角化溢價 vs. 折價：Pure-Play SOTP 量化基準法（\$63 溢價 vs. \$43 折價）、GE 2001 年前後轉折。
+  - 綜效迷思與母合優勢：台灣金控/Happy Go 迷思、後台綜效（VW/Skoda vs. 超商現煮咖啡失敗）、PepsiCo Frito-Lay 貨架綁售議價力、台塑 × 長庚醫院（製造業成本會計與 KPI 跨界輸出）。
+  - BCG 矩陣盲點與治理微型個案：劉董／何總／劉副總／蔡主任困局；破除封閉內部資本市場依賴，透過 **Angel / VC Roadshow** 引入外部資金與客觀市場估值驗證。
+- **[[02_核心必修/04_策略管理/02_模組筆記/Module_4_公司策略與全球布局/M4-2_全球化策略與市場進入模式\|M4-2 全球化策略與市場進入模式 (Ch10 / Session 4-2)]]** ⚪
+- **[[02_核心必修/04_策略管理/02_模組筆記/Module_4_公司策略與全球布局/M4-3_X-Tech中國市場進入與合資決策\|M4-3 X-Tech 中國市場進入與合資決策 (Case Study / Session 4)]]** 🟢
+  - HBS *To JV or Not To JV?* 個案：Lucent/Cisco 委託台灣 EMS 赴中施壓、Southco／正林 Nextron／IDJ／WOFE 四方案攻防與 A-Light 拒絕合資的隱含訊號。
+  - 吳教授三大 Takeaway：環境×行為不確定性雙軸壓縮 JV 空間、夥伴篩選三層漏斗（互補資源 ➔ 主導性 ➔ 長期共同目標）、策略理性（輕資產服務中心）vs. CEO 代理問題（融資重資產刷估值下車）。
+
+---
+
 ## 🧮 策略管理經典理論矩陣與經理人工具箱
 
 | 分析層次 | 理論 / 模型名稱 | 代表學者 / 實踐 | 經理人管理意涵與分析工具箱 | 實務應用情境 |
@@ -172,3 +186,5 @@ flowchart TD
   - [[98_商業概念庫/Weak_Signals_弱訊號與小趨勢辨識\|Weak_Signals_弱訊號與小趨勢辨識]] · [[98_商業概念庫/Turnkey_vs_Internal_RD_技術授權與自主研發抉擇\|Turnkey_vs_Internal_RD_技術授權與自主研發抉擇]] · [[98_商業概念庫/Selling_Shovels_Strategy_賣軍火與賣鏟人策略\|Selling_Shovels_Strategy_賣軍火與賣鏟人策略]] · [[98_商業概念庫/Dual_Positioning_Trap_雙重定位陷阱與品牌代工衝突\|Dual_Positioning_Trap_雙重定位陷阱與品牌代工衝突]]
 - **企業能耐與事業策略**：
   - [[98_商業概念庫/Organizational_Ambidexterity_組織雙巧性\|Organizational_Ambidexterity_組織雙巧性]] · [[98_商業概念庫/Functional_vs_Emotional_Value_功能價值與情緒價值\|Functional_vs_Emotional_Value_功能價值與情緒價值]] · [[98_商業概念庫/Frontstage_Backstage_Strategy_前台價值與後台成本架構\|Frontstage_Backstage_Strategy_前台價值與後台成本架構]] · [[98_商業概念庫/Small_Order_Quick_Response_小單快反供應鏈\|Small_Order_Quick_Response_小單快反供應鏈]] · [[98_商業概念庫/Economies_of_Scale_Scope_Experience_規模範疇與經驗曲線\|Economies_of_Scale_Scope_Experience_規模範疇與經驗曲線]] · [[98_商業概念庫/In_Search_of_Excellence_Myth_追求卓越的迷思與成功學批判\|In_Search_of_Excellence_Myth_追求卓越的迷思與成功學批判]] · [[98_商業概念庫/brand-equity-lagging-indicator_品牌價值落後指標論\|Brand_Equity_Lagging_Indicator_品牌價值落後指標論]] · [[98_商業概念庫/Institutional_Cost_Tariff_Threshold_制度成本與小額關稅門檻\|Institutional_Cost_Tariff_Threshold_制度成本與小額關稅門檻]]
+- **多角化與非對稱賽局（11/29 新增）**：
+  - [[98_商業概念庫/David_vs_Goliath_Asymmetric_Strategy_以小搏大與非對稱策略\|David_vs_Goliath_Asymmetric_Strategy_以小搏大與非對稱策略]] · [[98_商業概念庫/Scale_Out_vs_Scope_Out_規模擴張與範疇擴張\|Scale_Out_vs_Scope_Out_規模擴張與範疇擴張]] · [[98_商業概念庫/Profit_Pools_Analysis_利潤池分析與相關多角化\|Profit_Pools_Analysis_利潤池分析與相關多角化]] · [[98_商業概念庫/Diversification_Premium_vs_Discount_多角化溢價與折價評估\|Diversification_Premium_vs_Discount_多角化溢價與折價評估]]
